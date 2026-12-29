@@ -1,39 +1,28 @@
-/* The interval is conditional on the retained seasonal shape. */
-function probabilityInterval(sp,month,prob){
-  const bounds=month?sp.monthlyIntervals?.[month-1]:sp.interval;
-  if(!Array.isArray(bounds)||bounds.length!==2||!bounds.every(Number.isFinite))return '';
-  const [lo,hi]=bounds;const label=`Chance on a visit ${fmtPct(prob)}. 80% interval: ${fmtPct(lo)} to ${fmtPct(hi)}.`;
-  const chance = Math.min(1, Math.max(0, prob));
-  return `<div class="prob-interval" role="img" aria-label="${esc(label)}" title="${esc(label)}"><div class="interval-rail"><span class="interval-band" style="left:${lo*100}%;width:${(hi-lo)*100}%"></span><span class="interval-tick" style="left:${chance*100}%"></span></div><div class="interval-limits" data-low="${lo}" data-high="${hi}"><span>${fmtPct(lo)}</span><span>${fmtPct(hi)}</span></div></div>`;
+/* Compact species rows. Species charts follow the hotspot month. */
+function speciesChart(sp, month) {
+  if (sp.monthly?.length !== 12 || !sp.monthly.every(Number.isFinite)) return '';
+  const maximum=Math.max(sp.overallProb,...sp.monthly);
+  const scale=maximum||1;
+  const peak=sp.monthly.indexOf(Math.max(...sp.monthly));
+  const flat=maximum===0||Math.max(...sp.monthly)-Math.min(...sp.monthly)<1e-12;
+  const label=flat?'Chance is the same in each month.':`Chance in each month, highest in ${MONTH_FULL[peak]}.`;
+  const bars=sp.monthly.map((value,index)=>`<i class="${month===index+1?'selected':''}" style="height:${100*value/scale}%"></i>`).join('');
+  return `<div class="compact-month-chart" role="img" aria-label="${esc(label)}" data-average="${!month}" style="--selected-average:${100*sp.overallProb/scale}%">${bars}</div>`;
 }
-function layoutIntervalLabels(card){
-  const row=card.querySelector('.interval-limits');if(!row||!row.clientWidth)return;
-  const labels=row.querySelectorAll('span'),width=row.clientWidth;
-  const halfA=labels[0].getBoundingClientRect().width/2,halfB=labels[1].getBoundingClientRect().width/2;
-  let a=Math.max(halfA,Math.min(width-halfA,width*Number(row.dataset.low)));
-  let b=Math.max(halfB,Math.min(width-halfB,width*Number(row.dataset.high)));
-  const minimum=halfA+halfB+6;
-  if(b-a<minimum){const middle=(a+b)/2;a=middle-minimum/2;b=middle+minimum/2;
-    if(a<halfA){b+=halfA-a;a=halfA;}
-    if(b>width-halfB){a-=b-(width-halfB);b=width-halfB;}
-  }
-  labels[0].style.left=`${a}px`;labels[1].style.left=`${b}px`;
-}
-(()=>{
-  const root=document.getElementById('reports');if(!root)return;
-  const watched=new Set(),resize=new ResizeObserver(entries=>entries.forEach(entry=>layoutIntervalLabels(entry.target)));
-  function scan(){
-    for(const card of watched)if(!card.isConnected){resize.unobserve(card);watched.delete(card);}
-    for(const card of root.querySelectorAll('.unified-card'))if(!watched.has(card)){watched.add(card);resize.observe(card);layoutIntervalLabels(card);}
-  }
-  new MutationObserver(scan).observe(root,{childList:true,subtree:true});scan();
-  document.fonts?.ready.then(()=>watched.forEach(layoutIntervalLabels));
-})();
-function card(r,month,site){
-  const sp=r.sp,image=speciesImages[sp.taxonName||sp.name.replace(/ \(exotic\)$/,'')];
-  const photo=image?`<a class="species-photo-link" href="${esc(image.source)}" target="_blank" rel="noopener noreferrer"><img class="species-photo" src="${image.src}" alt="${esc(sp.name)}" loading="lazy" decoding="async"></a>`:'';
+
+function card(row,month,site) {
+  const sp=row.sp;
+  const image=speciesImages[sp.taxonName||sp.name.replace(/ \(exotic\)$/,'')];
+  const source=image?`<a class="species-photo-link" href="${esc(image.source)}" target="_blank" rel="noopener noreferrer"><img class="species-photo" src="${esc(image.src)}" alt="${esc(sp.name)}" loading="lazy" decoding="async"></a>`:'';
   const credit=image?`<span class="photo-credit">Photo: ${esc(image.author||'Wikimedia Commons contributor')} · <a href="${esc(image.license_url||image.source)}" target="_blank" rel="noopener noreferrer">${esc(image.license||'Wikimedia Commons')}</a> · cropped</span>`:'';
-  const interval=probabilityInterval(sp,month,r.prob),chart=speciesMonthChart(sp,month,site);
+  const bounds=month?sp.monthlyIntervals?.[month-1]:sp.interval;
+  const validBounds=bounds?.length===2&&bounds.every(Number.isFinite);
+  const rangeLabel=validBounds?`${Math.round(100*bounds[0])}–${fmtPct(bounds[1])}`:'';
+  const accessibleRange=validBounds?`, could be ${fmtPct(bounds[0])} to ${fmtPct(bounds[1])}`:'';
+  const range=validBounds?`<div>chance <button class="text-button" type="button" data-show-range aria-haspopup="dialog">could be <b>${rangeLabel}</b></button></div>`:'';
+  const rarity=isAllBirds()?'':`<div class="species-rarity-details"><span><b>${fmtSpeciesScore(row.contrib)}</b> <button class="text-button" type="button" data-show-rarity aria-haspopup="dialog">rarity points</button>${month?` in ${MONTHS[month-1]}`:''}</span><span><b>${fmtSpeciesScore(sp.rarity)}</b> <button class="text-button" type="button" data-show-rarity aria-haspopup="dialog">rarity weight</button></span></div>`;
   const key=esc(JSON.stringify([site.id,sp.name]));
-  return `<article class="species-card unified-card ${r.focal?'species-card-focal':''}" data-site-id="${esc(site.id)}" data-species-key="${key}"><div class="species-top ${image?'has-photo':''}">${photo}<div class="species-card-stats"><div class="species-name">${esc(sp.name)}</div><div class="probability"><span>${fmtPct(r.prob)}</span><button type="button" class="visit-caption text-button" data-show-uncertainty aria-haspopup="dialog">chance on<br>a visit</button></div>${interval}</div></div>${chart?`<div class="species-main">${chart}</div>`:''}<details data-site-id="${esc(site.id)}" data-species-key="${key}"><summary>More details</summary><div class="detail-row detail-row-compact"><span><b>${fmtSpeciesScore(r.contrib)}</b> ${month?`rarity points in ${MONTHS[month-1]}`:'rarity points'}</span><span><b>${fmtSpeciesScore(sp.rarity)}</b> rarity weight</span></div>${credit}</details></article>`;
+  const name=esc(sp.name).replaceAll('/','/<wbr>');
+  const chance=fmtPct(row.prob);
+  return `<article class="species-card unified-card${row.focal?' species-card-focal':''}" data-site-id="${esc(site.id)}" data-species-key="${key}"${row.supporting?' data-supporting-card':''}><div class="species-row-photo">${source}</div><div class="species-row-middle"><div class="species-name">${name}</div>${speciesChart(sp,month)}</div><button class="species-chance text-button" type="button" data-show-uncertainty aria-haspopup="dialog" aria-label="${chance} chance${accessibleRange}. Explain chance">${chance}</button><details data-site-id="${esc(site.id)}" data-species-key="${key}"><summary><span>More ${reportChevron}</span><span class="species-row-month">${month?MONTHS[month-1]:'Avg'}</span></summary><div class="species-row-details">${range}${rarity}${credit}</div></details></article>`;
 }

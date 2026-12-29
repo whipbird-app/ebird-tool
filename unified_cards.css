@@ -1,49 +1,3 @@
-/* Day species cards retain the 220px live grid minimum and the 320px card cap. */
-.species-card.unified-card {
-  --card-padding-block:12px;
-  --card-padding-inline:14px;
-  width:100%; max-width:320px; min-width:0; box-sizing:border-box;
-  container-type:inline-size; border:1px solid var(--line); border-radius:var(--r-md);
-  padding:var(--card-padding-block) var(--card-padding-inline);
-  background:var(--panel); box-shadow:var(--shadow-card);
-  transition:transform 160ms ease-out,box-shadow 160ms ease-out;
-}
-.unified-card .species-top { grid-template-columns:minmax(0,1fr); gap:12px; align-items:start; }
-.unified-card .species-top.has-photo { grid-template-columns:88px minmax(0,1fr); }
-.unified-card .species-photo-link,.unified-card .species-photo { width:88px; height:88px; border-radius:var(--r-md); background:var(--placeholder); }
-.unified-card .species-name { font-size:var(--fs-16); font-weight:var(--fw-semibold); line-height:var(--lh-heading); min-width:0; overflow-wrap:anywhere; hyphens:none; }
-.unified-card .species-card-stats { display:grid; min-width:0; gap:6px; }
-.site-card .unified-card .probability {
-  display:flex; flex-wrap:wrap; align-items:flex-start; gap:3px 7px;
-  min-width:0; font-size:var(--fs-26); font-weight:var(--fw-bold); line-height:var(--lh-figure); text-align:left; font-variant-numeric:tabular-nums;
-}
-.unified-card .visit-caption {
-  display:block; margin:0; color:var(--muted); font-size:var(--fs-11);
-  line-height:var(--lh-label); font-weight:var(--fw-regular); text-align:left;
-  text-decoration:underline dotted var(--axis); text-underline-offset:3px;
-}
-.unified-card .species-main { display:grid; gap:10px; margin-top:12px; }
-.unified-card .prob-interval { min-width:0; color:var(--subtle); font-size:var(--fs-11); font-variant-numeric:tabular-nums; }
-.unified-card .interval-rail { position:relative; height:8px; border-radius:var(--r-sm); background:var(--interval-rail); }
-.unified-card .interval-band { position:absolute; height:100%; border-radius:var(--r-sm); background:var(--interval-band); }
-.unified-card .interval-tick {
-  position:absolute; top:50%; transform:translate(-50%,-50%); width:2px; height:14px; border-radius:1px; background:var(--interval-tick);
-}
-.unified-card .interval-limits { position:relative; height:14px; line-height:var(--lh-chart-label); }
-.unified-card .interval-limits span { position:absolute; top:0; transform:translateX(-50%); white-space:nowrap; }
-.unified-card details { margin-top:10px; }
-.unified-card details > summary { list-style:none; color:var(--muted); font-size:var(--fs-14); font-weight:var(--fw-regular); }
-.unified-card details > summary::-webkit-details-marker { display:none; }
-.unified-card details > summary::after { content:' ›' / ''; }
-.unified-card details[open] > summary::after { content:' ⌄' / ''; }
-.unified-card.species-card-focal { border:2px solid var(--blue); padding:11px 13px; background:var(--panel); }
-@media(hover:hover) {
-  .unified-card:hover { transform:translateY(-1px); box-shadow:var(--shadow-card-hover); }
-}
-@media(prefers-reduced-motion:reduce) {
-  .unified-card,.unified-card:hover { transition:none; transform:none; }
-}
-
 .monthly-chart {
   --month-track-height:40px;
   --month-gap:4px;
@@ -52,23 +6,18 @@
 .month-bars-grid {
   display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:var(--month-gap); position:relative; min-width:0;
 }
-.month-bars-grid::after {
-  content:""; position:absolute; inset-inline:0;
-  top:calc(var(--month-track-height) * (1 - var(--average-ratio)));
-  border-top:1.5px dotted var(--ink); pointer-events:none;
-}
-.month-bars-grid[data-average=true]::after { border-color:var(--blue); }
+
 .monthly-chart .month-bar {
   position:relative; display:flex; flex-direction:column; gap:4px; min-width:0;
   padding:0; border:0; background:transparent; color:var(--muted); cursor:pointer;
 }
-.monthly-chart .month-track { display:flex; align-items:end; justify-content:center; height:var(--month-track-height); width:100%; border-bottom:1px solid var(--axis); }
-.monthly-chart .month-track span { width:46%; background:var(--chart-sage); border-radius:99px 99px 2px 2px; }
+.monthly-chart .month-track { display:flex; align-items:end; justify-content:center; height:var(--month-track-height); width:100%; border-bottom:1px solid var(--chart-baseline); }
+.monthly-chart .month-track span { width:100%; background:var(--chart-bar); box-shadow:inset 0 0 0 1px var(--chart-bar-edge); }
 @media(hover:hover) {
-  .monthly-chart .month-bar[aria-pressed=false]:hover .month-track span { background:var(--chart-sage-hover); cursor:pointer; }
+  .monthly-chart .month-bar[aria-pressed=false]:hover .month-track span { background:var(--chart-bar-hover); cursor:pointer; }
 }
 .monthly-chart .month-letter { align-self:center; color:var(--subtle); font-size:var(--fs-11); line-height:var(--lh-chart-label); }
-.monthly-chart .month-bar[aria-pressed=true] .month-track span { background:var(--blue); }
+.monthly-chart .month-bar[aria-pressed=true] .month-track span { background:var(--blue); box-shadow:none; }
 .monthly-chart .month-bar[aria-pressed=true] .month-letter { color:var(--blue); font-weight:var(--fw-bold); }
 .monthly-chart .average-month-button {
   display:block; width:36px; margin-bottom:14px; padding:3px 0; border:1px solid var(--axis);
@@ -84,9 +33,61 @@
 .monthly-chart .month-bar:nth-child(-n+3) .month-tip { left:0; transform:none; }
 .monthly-chart .month-bar:nth-child(n+10) .month-tip { right:0; left:auto; transform:none; }
 
-@container (max-width:205px) {
-  .unified-card .species-name { font-size:var(--fs-14); }
-  .site-card .unified-card .probability { font-size:var(--fs-22); }
-  .unified-card .visit-caption { font-size:var(--fs-11); }
-  .unified-card .monthly-chart { --month-gap:3px; }
+
+.compact-month-chart[data-average=true]::after {
+  content:""; position:absolute; z-index:1; inset-inline:-2px; bottom:var(--selected-average);
+  height:2px; transform:translateY(50%); border-radius:var(--r-pill); background:var(--blue); pointer-events:none;
+}
+.header-monthly-profile { position:relative; }
+.header-monthly-profile .month-bars-grid[data-average=true]::after {
+  content:""; position:absolute; z-index:1; pointer-events:none; inset-inline:-2px;
+  top:calc(var(--month-track-height) * (1 - var(--average-ratio)));
+  height:2px; border-radius:var(--r-pill); background:var(--blue); transform:translateY(-50%);
+}
+.day-report .species-grid:has(>.unified-card) {
+  display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));
+  align-items:start; gap:0 28px; overflow:hidden; padding:0 12px;
+  background:white; border:1px solid var(--line); border-radius:var(--r-md);
+}
+.day-report .unified-card {
+  --chance-width:58px; --row-gap:12px;
+  display:grid; grid-template-columns:76px minmax(0,1fr) var(--chance-width); column-gap:var(--row-gap);
+  background:transparent; border:0; border-top:1px solid var(--line);
+  border-radius:0; padding:12px 0; margin:-1px 0 0; min-width:0; box-shadow:none;
+}
+.unified-card.species-card-focal { background:var(--blue-soft); }
+.species-row-photo { grid-area:1 / 1 / 3 / 2; min-height:76px; }
+.species-row-photo .species-photo-link,.species-row-photo img { display:block; width:76px; height:76px; border-radius:50%; object-fit:cover; }
+.species-row-middle { grid-area:1 / 2 / 2 / 3; min-width:0; padding-bottom:2px; }
+.day-report .unified-card .species-name { font-size:var(--fs-16); font-weight:var(--fw-semibold); line-height:var(--lh-heading); overflow-wrap:normal; }
+.unified-card .species-chance {
+  grid-area:1 / 3 / 2 / 4; place-self:center end; min-width:var(--chance-width);
+  text-align:right; color:var(--ink); font:var(--fw-bold) var(--fs-26)/var(--lh-label) Figtree,system-ui,sans-serif;
+  font-variant-numeric:tabular-nums; text-decoration:underline dotted var(--blue) 2px; text-underline-offset:5px;
+}
+.compact-month-chart {
+  position:relative; display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); align-items:end;
+  gap:2px; height:32px; margin-top:6px; border-bottom:1px solid var(--chart-baseline);
+}
+.compact-month-chart i { background:var(--chart-bar); box-shadow:inset 0 0 0 1px var(--chart-bar-edge); }
+.compact-month-chart i.selected { background:var(--blue); box-shadow:none; }
+.unified-card details { grid-column:2 / -1; margin:0; min-width:0; }
+.unified-card details>summary {
+  display:flex; align-items:center; justify-content:space-between; gap:4px; list-style:none;
+  margin-inline-end:calc(var(--chance-width) + var(--row-gap)); font-size:var(--fs-12);
+  font-weight:var(--fw-regular); line-height:var(--lh-body); color:var(--muted);
+}
+.unified-card details>summary::-webkit-details-marker { display:none; }
+.unified-card summary>span:first-child { display:flex; align-items:center; gap:3px; }
+.unified-card summary .report-chevron { width:10px; height:10px; transform:rotate(-90deg); flex:none; }
+.unified-card details[open] summary .report-chevron { transform:none; }
+.species-row-month { font-size:var(--fs-11); color:var(--blue); font-weight:var(--fw-bold); }
+.species-row-details { display:grid; gap:4px; border-top:1px solid var(--line); margin-top:6px; padding-top:8px; color:var(--muted); font-size:var(--fs-12); }
+.species-row-details b { color:var(--ink); }
+.species-row-details .text-button { text-decoration-style:dotted; }
+.species-row-details .photo-credit a { color:var(--blue); }
+.species-rarity-details { display:flex; flex-wrap:wrap; gap:4px 16px; }
+.species-rarity-details > span { white-space:nowrap; }
+@media(max-width:360px) {
+  .day-report .unified-card { --row-gap:9px; }
 }

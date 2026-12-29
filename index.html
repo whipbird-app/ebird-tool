@@ -9,7 +9,7 @@
   <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <style>
     html{scrollbar-gutter:stable}
-    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Arial,Helvetica,sans-serif;line-height:var(--lh-body)}button,input,select{font:inherit}a{color:var(--blue);text-decoration:none;font-weight:var(--fw-bold)}.page{width:min(1180px,100%);margin:0 auto;padding:18px}.topbar{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}.report-title{margin:0 0 8px;font-size:var(--fs-26);line-height:var(--lh-heading)}.ghost-btn{border:1px solid var(--line);border-radius:var(--r-pill);background:var(--panel);color:var(--muted);padding:7px 11px;font-weight:var(--fw-bold);font-size:var(--fs-14);cursor:pointer}.ghost-btn:hover{color:var(--ink);border-color:var(--line-strong)}.toolbar{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-sm);box-shadow:none;padding:14px;margin-bottom:14px}.control-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.control label{display:block;color:var(--muted);font-size:var(--fs-12);font-weight:var(--fw-bold);text-transform:uppercase;margin-bottom:4px}.control select,.control input{width:100%;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--panel);color:var(--ink);padding:8px 10px}.control select:disabled{background:var(--bg);color:var(--subtle)}.btn{border:1px solid var(--line);border-radius:var(--r-pill);background:var(--panel);color:var(--ink);padding:8px 12px;font-weight:var(--fw-bold);cursor:pointer}.btn:hover{border-color:var(--line-strong)}.summary-line{color:var(--muted);font-size:var(--fs-14)}.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-sm);box-shadow:none;margin:14px 0;overflow:hidden}.map-panel.open .map-head .panel-head{border-bottom:1px solid var(--line)}.map-wrap{padding:14px 16px}.map-tools{display:flex;align-items:center;gap:8px;margin-bottom:10px}.map-zoom-label{color:var(--muted);font-size:var(--fs-14);font-weight:var(--fw-bold);min-width:48px;text-align:center}.mock-map{position:relative;height:360px;border:1px solid var(--line);border-radius:var(--r-sm);background:linear-gradient(135deg,var(--map-loading),var(--map-loading));overflow:hidden}.legend{display:grid;gap:7px;font-size:var(--fs-14);margin-bottom:12px}.legend-row{display:flex;align-items:center;gap:8px}.swatch{width:18px;height:18px;border-radius:50%;border:1px solid var(--data-outline)}.site-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-sm);box-shadow:none;overflow:hidden;margin:14px 0}.site-title{margin:3px 0 8px;font-size:var(--fs-26);line-height:var(--lh-label)}.site-meta{display:flex;flex-wrap:wrap;gap:8px 14px;color:var(--muted);font-size:var(--fs-16)}.section{padding:18px 20px 20px;border-top:1px solid var(--line)}.section:first-of-type{border-top:0}.section-foot{margin:10px 0 0;color:var(--muted);font-size:var(--fs-12)}.species-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.species-card{border:1px solid var(--line);border-radius:var(--r-sm);background:var(--panel);padding:14px}.species-card-focal{border-color:var(--tier-excellent);background:var(--warn-bg)}.species-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:start}.species-name{font-size:var(--fs-18);font-weight:var(--fw-bold);line-height:var(--lh-heading)}.probability{min-width:86px;text-align:right;font-size:var(--fs-26);font-weight:var(--fw-bold);line-height:var(--lh-figure)}.probability small{display:block;margin-top:4px;color:var(--muted);font-size:var(--fs-11);font-weight:var(--fw-bold);text-transform:uppercase}.badge{display:inline-flex;align-items:center;min-height:24px;padding:3px 9px;border-radius:var(--r-pill);border:1px solid transparent;color:var(--ink);font-size:var(--fs-12);font-weight:var(--fw-regular);white-space:nowrap}.badge-orange{background:var(--warn-bg);border-color:var(--warn-line)}.site-badges .badge-orange{font-weight:var(--fw-bold)}.detail-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:9px;padding-top:10px;border-top:1px solid var(--line);color:var(--muted);font-size:var(--fs-14)}.detail-row-compact{grid-template-columns:repeat(2,minmax(0,1fr))}.detail-row b{display:block;color:var(--ink);font-size:var(--fs-14)}details{margin-top:10px}summary{cursor:pointer;color:var(--muted);font-size:var(--fs-14);font-weight:var(--fw-bold)}.supporting summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 14px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--panel);color:var(--ink)}.chip-wrap{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;padding:12px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--panel)}.species-chip{padding:7px 10px;border-radius:var(--r-pill);background:var(--blue-soft);color:var(--ink);font-size:var(--fs-14)}.species-chip b{margin-left:4px}.mode-button.active{border-color:var(--tier-excellent);background:var(--warn-bg)}.month-row.active{border-color:var(--tier-excellent);background:var(--warn-bg);color:var(--ink)}.month-row.active .bar-fill{background:var(--warn-line)}.suggest-wrap{position:relative}.suggestions{position:absolute;z-index:20;left:0;right:0;top:calc(100% + 4px);max-height:240px;overflow:auto;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--panel);box-shadow:none;padding:4px}.suggestion{display:block;width:100%;border:0;background:var(--panel);color:var(--ink);text-align:left;padding:8px 10px;border-radius:var(--r-sm);cursor:pointer}.suggestion:hover,.suggestion:focus{background:var(--blue-soft);outline:none}.empty{color:var(--muted);font-size:var(--fs-14)}.hidden{display:none!important}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Arial,Helvetica,sans-serif;line-height:var(--lh-body)}button,input,select{font:inherit}a{color:var(--blue);text-decoration:none;font-weight:var(--fw-bold)}.page{width:min(1180px,100%);margin:0 auto;padding:18px}.topbar{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}.report-title{margin:0 0 8px;font-size:var(--fs-26);line-height:var(--lh-heading)}.ghost-btn{border:1px solid var(--line);border-radius:var(--r-pill);background:var(--panel);color:var(--muted);padding:7px 11px;font-weight:var(--fw-bold);font-size:var(--fs-14);cursor:pointer}.ghost-btn:hover{color:var(--ink);border-color:var(--line-strong)}.toolbar{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-sm);box-shadow:none;padding:14px;margin-bottom:14px}.control-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.control label{display:block;color:var(--muted);font-size:var(--fs-12);font-weight:var(--fw-bold);text-transform:uppercase;margin-bottom:4px}.control select,.control input{width:100%;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--panel);color:var(--ink);padding:8px 10px}.control select:disabled{background:var(--bg);color:var(--subtle)}.btn{border:1px solid var(--line);border-radius:var(--r-pill);background:var(--panel);color:var(--ink);padding:8px 12px;font-weight:var(--fw-bold);cursor:pointer}.btn:hover{border-color:var(--line-strong)}.summary-line{color:var(--muted);font-size:var(--fs-14)}.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-sm);box-shadow:none;margin:14px 0;overflow:hidden}.map-panel.open .map-head .panel-head{border-bottom:1px solid var(--line)}.map-wrap{padding:14px 16px}.map-tools{display:flex;align-items:center;gap:8px;margin-bottom:10px}.map-zoom-label{color:var(--muted);font-size:var(--fs-14);font-weight:var(--fw-bold);min-width:48px;text-align:center}.mock-map{position:relative;height:360px;border:1px solid var(--line);border-radius:var(--r-sm);background:linear-gradient(135deg,var(--map-loading),var(--map-loading));overflow:hidden}.legend{display:grid;gap:7px;font-size:var(--fs-14);margin-bottom:12px}.legend-row{display:flex;align-items:center;gap:8px}.swatch{width:18px;height:18px;border-radius:50%;border:1px solid var(--data-outline)}.site-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-sm);box-shadow:none;overflow:hidden;margin:14px 0}.site-title{margin:3px 0 8px;font-size:var(--fs-26);line-height:var(--lh-label)}.site-meta{display:flex;flex-wrap:wrap;gap:8px 14px;color:var(--muted);font-size:var(--fs-16)}.section{padding:18px 20px 20px;border-top:1px solid var(--line)}.section:first-of-type{border-top:0}.section-foot{margin:10px 0 0;color:var(--muted);font-size:var(--fs-12)}.species-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.species-card{border:1px solid var(--line);border-radius:var(--r-sm);background:var(--panel);padding:14px}.species-card-focal{border-color:var(--brand-gold);background:var(--warn-bg)}.species-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:start}.species-name{font-size:var(--fs-18);font-weight:var(--fw-bold);line-height:var(--lh-heading)}.probability{min-width:86px;text-align:right;font-size:var(--fs-26);font-weight:var(--fw-bold);line-height:var(--lh-figure)}.probability small{display:block;margin-top:4px;color:var(--muted);font-size:var(--fs-11);font-weight:var(--fw-bold);text-transform:uppercase}.badge{display:inline-flex;align-items:center;min-height:24px;padding:3px 9px;border-radius:var(--r-pill);border:1px solid transparent;color:var(--ink);font-size:var(--fs-12);font-weight:var(--fw-regular);white-space:nowrap}.badge-orange{background:var(--warn-bg);border-color:var(--warn-line)}.site-badges .badge-orange{font-weight:var(--fw-bold)}.detail-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:9px;padding-top:10px;border-top:1px solid var(--line);color:var(--muted);font-size:var(--fs-14)}.detail-row-compact{grid-template-columns:repeat(2,minmax(0,1fr))}.detail-row b{display:block;color:var(--ink);font-size:var(--fs-14)}details{margin-top:10px}summary{cursor:pointer;color:var(--muted);font-size:var(--fs-14);font-weight:var(--fw-bold)}.supporting summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 14px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--panel);color:var(--ink)}.chip-wrap{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;padding:12px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--panel)}.species-chip{padding:7px 10px;border-radius:var(--r-pill);background:var(--blue-soft);color:var(--ink);font-size:var(--fs-14)}.species-chip b{margin-left:4px}.mode-button.active{border-color:var(--brand-gold);background:var(--warn-bg)}.month-row.active{border-color:var(--brand-gold);background:var(--warn-bg);color:var(--ink)}.month-row.active .bar-fill{background:var(--warn-line)}.suggest-wrap{position:relative}.suggestions{position:absolute;z-index:20;left:0;right:0;top:calc(100% + 4px);max-height:240px;overflow:auto;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--panel);box-shadow:none;padding:4px}.suggestion{display:block;width:100%;border:0;background:var(--panel);color:var(--ink);text-align:left;padding:8px 10px;border-radius:var(--r-sm);cursor:pointer}.suggestion:hover,.suggestion:focus{background:var(--blue-soft);outline:none}.empty{color:var(--muted);font-size:var(--fs-14)}.hidden{display:none!important}
     @media(max-width:900px){.control-grid{grid-template-columns:1fr}.species-grid{grid-template-columns:1fr}.mock-map{height:300px}}
     @media(max-width:560px){.page{padding:12px}.topbar{display:block}.ghost-btn{margin-bottom:10px}.site-header,.section{padding:16px}.species-top{grid-template-columns:minmax(0,1fr) auto;gap:10px}.probability{text-align:right;min-width:72px;font-size:var(--fs-22)}.probability small{font-size:var(--fs-11)}.detail-row{grid-template-columns:1fr}.supporting summary{align-items:flex-start;flex-direction:column}}
     /* Compact species cards: quieter typography and higher information density. */
@@ -47,10 +47,6 @@
     .filter-block>.subcontrol-grid{grid-template-columns:1fr;margin-top:10px}
     .map-legend-controls{display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;margin-top:10px}
     .map-legend-controls .legend{margin-bottom:0}
-    .best-hotspots-row{display:flex;align-items:center;gap:7px}
-    .best-hotspots-note{text-transform:none;font-weight:var(--fw-regular)}
-    .best-hotspots{display:flex;align-items:center;gap:7px;margin:0;color:var(--muted);font-size:var(--fs-12);font-weight:var(--fw-semibold)}
-    .best-hotspots input{width:18px;height:18px;margin:0;accent-color:var(--blue)}
     .site-card .metric strong,.site-card .probability,.site-card .view-picker select{font-size:var(--fs-16)}
     @media(max-width:900px){
       .toolbar{display:flex;flex-direction:column;gap:12px}
@@ -146,9 +142,8 @@
 <link rel="preload" href="fonts/figtree-variable.ttf?v=579e2ab5f30b" as="font" type="font/ttf" crossorigin>
 <!-- Optional CARTO basemap key restricted to the deployed report origin. -->
 <meta name="carto-basemap-key" content="">
-<link rel="stylesheet" href="night-mode.css?v=775a42592ae4">
-<link rel="stylesheet" href="unified_cards.css?v=ac4d1b613057">
-<link rel="stylesheet" href="all-birds.css?v=3f6e50b37fba">
+<link rel="stylesheet" href="unified_cards.css?v=8c7692a6f75a">
+<link rel="stylesheet" href="all-birds.css?v=0c234eb5972b">
 </head>
 <body>
   <main class="page">
@@ -163,9 +158,8 @@
           <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
         <nav class="site-popup title-menu-options" id="titleMenuOptions" aria-label="Report links" hidden>
-          <a id="nightModeLink" href="#mode=night">Night mode</a>
-          <button id="technicalInfoBtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="technicalDetailsOverlay">Technical details</button>
-          <a class="feedback-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeRLAeCvHaaiGpyVHprZHN-jNAhXIX4F59FEp7RlEN5Jcez5A/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer">Send feedback</a>
+          <button id="technicalInfoBtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="technicalDetailsOverlay">Probability model</button>
+          <a class="feedback-link" href="https://docs.google.com/forms/d/e/1FAIpQLSeRLAeCvHaaiGpyVHprZHN-jNAhXIX4F59FEp7RlEN5Jcez5A/viewform?usp=publish-editor" target="_blank" rel="noopener noreferrer">Feedback form</a>
         </nav>
       </div>
     </div>
@@ -182,27 +176,33 @@
   </header>
   <div class="technical-overlay-content">
     <section class="panel technical-info-card">
-      <h2 class="technical-details-title" id="technicalDetailsTitle">Technical details</h2>
+      <h2 class="technical-details-title" id="technicalDetailsTitle">Probability model</h2>
       <p class="technical-subhead">[Placeholder subhead describing what this page covers.]</p>
       <div id="technicalInfoPanel" class="technical-content">
         <details class="technical-section"><summary>Data</summary><div class="technical-section-body"><p>This section will explain which eBird checklists the tool uses.</p></div></details>
         <details class="technical-section"><summary>Regions</summary><div class="technical-section-body"><p>This section will describe how the regions are defined.</p></div></details>
-        <details class="technical-section" id="probability-model"><summary>Probability Model</summary><div class="technical-section-body"><p>In this section, "probability" means the chance on a visit shown on each species card.</p><p>This section will explain how the tool estimates species probabilities.</p></div></details>
-        <details class="technical-section"><summary>Hotspot ordering</summary><div class="technical-section-body"><p>This section will explain how the tool orders hotspots.</p></div></details>
+        <details class="technical-section" id="probability-model"><summary>Probability Model</summary><div class="technical-section-body"><p>In this section, "probability" means the chance shown on each species row.</p><p>This section will explain how the tool estimates species probabilities.</p></div></details>
       </div>
     </section>
   </div>
 </dialog>
     <dialog id="dayUncertainty" aria-labelledby="dayUncertaintyTitle">
       <form method="dialog"><button type="submit" class="text-button">Close</button></form>
-      <h2 id="dayUncertaintyTitle">Chance on a Visit</h2>
+      <h2 id="dayUncertaintyTitle">Chance</h2>
       <ul>
-        <li>Chance on a visit is the chance that you would see this species in a typical birding visit to this hotspot.</li>
-        <li>Chance on a visit is calculated by the <a class="text-button" data-technical-link href="#probability-model" aria-haspopup="dialog">probability model</a>.</li>
-        <li>The blue band on each species card is the 80% interval. The numbers at each end show how low or high the true chance on a visit could be.</li>
-        <li>8 times out of 10, the true chance falls within the interval.</li>
-        <li>Intervals are narrow at hotspots with thousands of checklists and wide at hotspots with only a handful.</li>
+        <li>Chance is how likely you are to see or hear this species on a typical birding visit to this hotspot.</li>
+        <li>It's calculated by the <a class="text-button" data-technical-link href="#probability-model" aria-haspopup="dialog">probability model</a>.</li>
         <li>Numbers are based on modelling assumptions and so are not perfect.</li>
+      </ul>
+    </dialog>
+    <dialog id="dayRange" aria-labelledby="dayRangeTitle">
+      <form method="dialog"><button type="submit" class="text-button">Close</button></form>
+      <h2 id="dayRangeTitle">Range</h2>
+      <ul>
+        <li>The range shows how low or high the chance could be.</li>
+        <li>This is calculated by the <a class="text-button" data-technical-link href="#probability-model" aria-haspopup="dialog">probability model</a>.</li>
+        <li>8 times out of 10, the true chance falls within that range.</li>
+        <li>Ranges are narrow at hotspots with thousands of checklists and wide at hotspots with only a handful.</li>
       </ul>
     </dialog>
     <dialog id="dayRarityDetails" aria-labelledby="dayRarityTitle">
@@ -210,23 +210,28 @@
       <h2 id="dayRarityTitle">Rarity points</h2>
       <div class="technical-section-body">
         <p>Hotspots and the species at each hotspot are ordered using rarity points.</p>
-        <div class="rarity-equation" role="group" aria-label="Rarity points equal chance on a visit multiplied by rarity weight">
+        <div class="rarity-equation" role="group" aria-label="Rarity points equal chance multiplied by rarity weight">
           <div class="rarity-result">
             <div class="rarity-term"><strong>Rarity points</strong></div>
             <span class="rarity-times" aria-hidden="true">=</span>
           </div>
           <div class="rarity-factors">
-            <div class="rarity-term"><strong>Chance on a visit</strong><span>How likely are you to record the species at this hotspot?</span></div>
+            <div class="rarity-term"><strong>Chance</strong><span>How likely are you to record the species at this hotspot? See <a class="text-button" data-technical-link href="#probability-model" aria-haspopup="dialog">probability model</a>.</span></div>
             <span class="rarity-times" aria-hidden="true">&times;</span>
-            <div class="rarity-term"><strong>Rarity weight</strong><span>How rare is the species generally?</span></div>
+            <div class="rarity-term"><strong>Rarity weight</strong><span>What is the chance the species is missing from 20 randomly chosen eBird checklists?</span></div>
           </div>
         </div>
-        <p>Chances on a visit are calculated using the <a class="text-button" data-technical-link href="#probability-model" aria-haspopup="dialog">probability model</a>.</p>
-        <p>A species is shown under a hotspot if it has more than 0.1 rarity points there in at least one month. The rarer a species is, the lower chance on a visit it needs to meet this threshold, down to a minimum of 10%. The most common species never qualify.</p>
-        <p>Under each hotspot, species are ordered by their rarity points in an average month.</p>
-        <p>Hotspots are ordered by their total rarity points: the sum of the rarity points of all species recorded there. Total rarity points is the answer to this question:</p>
-        <blockquote>If you took 20 checklists from eBird at random and then visited the hotspot, how many species would you expect to record that weren't on any of the checklists?</blockquote>
-        <p class="rarity-tiers"><span><strong>Excellent</strong> 5 or more</span><span><strong>Good</strong> 3.5 to under 5</span><span><strong>Fair</strong> 2 to under 3.5</span><span><strong>Quiet</strong> under 2</span></p>
+        <p>Species are shown under a hotspot if they have more than 0.1 rarity points there in at least one month. The rarer a species is, the lower chance it needs to meet this threshold, down to a minimum of 10%. Common species never qualify.</p>
+        <p>Species are ordered under each hotspot by their rarity points in an average month.</p>
+        <p>Hotspots are ordered by their total rarity points – the sum of the rarity points of all species recorded there. Total rarity points is the answer to this question:</p>
+        <blockquote>If you chose 20 eBird checklists at random and then visited the hotspot, how many species would you expect to record that weren't on any of the checklists?</blockquote>
+        <ul class="rarity-tiers">
+          <li><i class="swatch tier-0" aria-hidden="true"></i><span><strong>Excellent</strong> 5 or more total rarity points</span></li>
+          <li><i class="swatch tier-1" aria-hidden="true"></i><span><strong>Good</strong> 3.5 to under 5</span></li>
+          <li><i class="swatch tier-2" aria-hidden="true"></i><span><strong>Fair</strong> 2 to under 3.5</span></li>
+          <li><i class="swatch tier-3" aria-hidden="true"></i><span><strong>Quiet</strong> under 2</span></li>
+        </ul>
+        <p>Exotic species receive a rarity weighting of 0.</p>
       </div>
     </dialog>
     <p class="report-sentence">Find the best places to see <span id="reportModePicker"></span> <span id="reportRegionPreposition">in</span> <span id="reportRegionPicker"></span><span id="reportMonthPhrase"> in <span id="reportMonthPicker"></span></span></p>
@@ -246,41 +251,14 @@
         <div class="filter-block"><div class="control suggest-wrap"><label for="hotspotSearch">Search hotspots</label><input id="hotspotSearch" autocomplete="off" placeholder="Search hotspots"><button class="search-clear hidden" id="clearHotspotBtn" type="button" aria-label="Clear hotspot" title="Clear hotspot">×</button><div class="suggestions hidden" id="hotspotSuggestions"></div></div></div>
       </div>
     </section>
+    <p class="bird-mode-description" id="reportCaption" aria-live="polite"></p>
 
     <section class="panel map-panel" id="mapPanel">
-      <div class="map-wrap hidden" id="mapBody"><div class="map-tools hidden"><button class="btn" id="zoomOutBtn" type="button">-</button><span class="map-zoom-label" id="mapZoomLabel">100%</span><button class="btn" id="zoomInBtn" type="button">+</button></div><div class="mock-map" id="mockMap" style="height:366px;background:#eef3f6"></div><div class="map-legend-controls"><div class="legend" id="legend"></div><div class="best-hotspots-row"><label class="best-hotspots" for="thresholdFilter"><input id="thresholdFilter" type="checkbox" checked><span><span class="best-hotspots-text">Show best hotspots only</span> <span class="best-hotspots-note">(25 or more)</span></span></label></div></div></div>
-      <div class="map-visibility"><div class="summary-line report-result-count" id="summaryLine"></div></div>
+      <div class="map-wrap hidden" id="mapBody"><div class="map-tools hidden"><button class="btn" id="zoomOutBtn" type="button">-</button><span class="map-zoom-label" id="mapZoomLabel">100%</span><button class="btn" id="zoomInBtn" type="button">+</button></div><div class="mock-map" id="mockMap" style="height:366px;background:#eef3f6"></div><div class="map-legend-controls"><div class="legend" id="legend"></div></div></div>
     </section>
 
     <section id="reports"></section>
     </div>
-  <template id="mode-copy-all">
-    <p>You've chosen all birds<span data-all-birds-ordering> which orders hotspots by the number of species you can expect to find on one visit</span>. <span data-best-month-note hidden></span>Based on eBird data.</p>
-  </template>
-  <template id="mode-copy-rare">
-    <p>You've chosen rare birds which screens out common species and focuses on the birds that make each hotspot worth the trip. The rarer the species, the <button type="button" class="text-button" data-show-rarity aria-haspopup="dialog">more it counts</button>. <span data-best-month-note hidden></span>Based on eBird data.</p>
-  </template>
-  <template id="mode-copy-night">
-    <p>You're in Night Mode. Explore where nocturnal species like owls and frogmouths have been recorded at night. Hotspots are ordered by the number of nocturnal species recorded there. Based on eBird data.</p>
-    <ul>
-      <li>Night records are sparse, so Night Mode doesn't estimate chances or seasonal patterns.</li>
-      <li>Species that aren't nocturnal are also recorded at night. These are listed under Other species.</li>
-      <li>Nocturnal species can still appear in other modes, because they can be recorded roosting during the day.</li>
-    </ul>
-    <div class="mode-explanation-links"><button type="button" class="mode-explanation-link" aria-expanded="false" aria-controls="night-details">Details</button></div>
-    <div id="night-details" class="mode-explanation-content" hidden>
-      <button class="mode-explanation-close" type="button" aria-label="Close details" aria-controls="night-details">×</button>
-      <div class="technical-section-body">
-        <ul>
-          <li>A checklist is included in Night Mode if it starts from 1 hour before local sunset onwards, or before local sunrise.</li>
-          <li>Night-time checklists are left out of other modes because they would distort the calculation of the chances.</li>
-          <li>Some checklists are included in all modes: those starting in the hour before sunset, or up to 3 hours before sunrise.</li>
-          <li>Unlike other modes, Night Mode includes checklists marked in eBird as incomplete or incidental, and hotspots with fewer than 5 checklists.</li>
-          <li>When observers go birding together, they can record a group checklist. Each observer can edit their own copy, so the copies can differ slightly. Night Mode only counts the group checklist once, but includes every species recorded on any copy. Other modes take the species from a single copy, to avoid distorting the calculation of the chances.</li>
-        </ul>
-      </div>
-    </div>
-  </template>
   </main>
 
   <script>
@@ -293,10 +271,10 @@
     function makeSite(r,i){const[id,name,group,region,score,checklists,x,y]=r;const hasSeasonality=i%5!==1;const monthly=hasSeasonality?MONTHS.map((_,idx)=>+(score+Math.sin((idx+i)/2.1)*.55+((i%4)-1.5)*.08).toFixed(3)):null;const monthlyChecklists=hasSeasonality?MONTHS.map((_,idx)=>Math.max(1,Math.round(checklists*(.06+((idx+i*3)%7)*.012)))):null;const species=speciesNames.map((sp,j)=>makeSpecies(sp,j,i));const flags=[];if(!hasSeasonality)flags.push('no monthly scores');return{id,name,group,region,score,checklists,monthlyChecklists,x,y,monthly,species,hasSeasonality,flags}}
     function makeSpecies(name,j,i){const rarity=Math.max(.05,Math.min(.99,.18+((j*17+i*7)%75)/100));const base=Math.max(.01,Math.min(.92,.04+((j*11+i*5)%48)/100));const contribution=+(base*rarity).toFixed(3);const seasonal=['Swift Parrot','Rose Robin','Buff-rumped Thornbill','Brown-headed Honeyeater','Fuscous Honeyeater','Noisy Friarbird','Scarlet Myzomela','Pacific Baza','White-throated Gerygone'].includes(name);let monthly=null,monthsLabel='';if(seasonal){const peak=(j*2+i)%12;monthly=MONTHS.map((_,m)=>{const dist=Math.min(Math.abs(m-peak),12-Math.abs(m-peak));return Math.max(0,Math.min(.95,base+(.38-dist*.07))).toFixed(3)*1});monthsLabel=`${MONTHS[(peak+11)%12]}-${MONTHS[(peak+1)%12]}`}const flags=[];if((j+i)%17===0)flags.push('not seen in last 3y');return{name,overallProb:+base.toFixed(3),contribution,rarity:+rarity.toFixed(3),seasonal:monthsLabel,monthly,flags}}
     const subregions=regions.filter(r=>r!=='Greater Sydney and Illawarra'&&r!=='Sydney surrounds');
-    let state={birdMode:'all',region:'sydney-core',regionChoice:slug(subregions[0]),threshold:'25',sort:'overall',month:9,species:'',speciesReturn:null,hotspot:'',mapOpen:true,mapNeedsFit:true,focusSelectedHotspot:false,technicalInfoOpen:false,selectedSite:null,siteViews:{},siteDetails:{},hashReady:false,mapRenderToken:0};
-    const els={region:qs('#regionFilter'),regionChoice:qs('#regionChoice'),threshold:qs('#thresholdFilter'),sort:qs('#sortMode'),month:qs('#monthSelect'),species:qs('#speciesSearch'),hotspot:qs('#hotspotSearch'),reports:qs('#reports'),summary:qs('#summaryLine'),mapPanel:qs('#mapPanel'),mapBody:qs('#mapBody'),map:qs('#mockMap'),legend:qs('#legend'),mapZoomLabel:qs('#mapZoomLabel'),technicalInfoCard:qs('#technicalInfoCard'),technicalInfo:qs('#technicalDetailsOverlay'),technicalInfoBtn:qs('#technicalInfoBtn'),technicalInfoClose:qs('#technicalInfoClose'),speciesControl:qs('#speciesControl'),speciesSuggestions:qs('#speciesSuggestions'),hotspotSuggestions:qs('#hotspotSuggestions'),clearHotspot:qs('#clearHotspotBtn'),clearSpecies:qs('#clearSpeciesFiltersBtn')};
+    let state={birdMode:'all',region:'sydney-core',regionChoice:slug(subregions[0]),modeTiers:'1100',speciesTiers:'1111',sort:'overall',month:9,species:'',speciesReturn:null,hotspot:'',mapOpen:true,mapNeedsFit:true,focusSelectedHotspot:false,technicalInfoOpen:false,selectedSite:null,siteViews:{},siteDetails:{},hashReady:false,mapRenderToken:0};
+    const els={region:qs('#regionFilter'),regionChoice:qs('#regionChoice'),sort:qs('#sortMode'),month:qs('#monthSelect'),species:qs('#speciesSearch'),hotspot:qs('#hotspotSearch'),reports:qs('#reports'),mapPanel:qs('#mapPanel'),mapBody:qs('#mapBody'),map:qs('#mockMap'),legend:qs('#legend'),mapZoomLabel:qs('#mapZoomLabel'),technicalInfoCard:qs('#technicalInfoCard'),technicalInfo:qs('#technicalDetailsOverlay'),technicalInfoBtn:qs('#technicalInfoBtn'),technicalInfoClose:qs('#technicalInfoClose'),speciesControl:qs('#speciesControl'),speciesSuggestions:qs('#speciesSuggestions'),hotspotSuggestions:qs('#hotspotSuggestions'),clearHotspot:qs('#clearHotspotBtn'),clearSpecies:qs('#clearSpeciesFiltersBtn')};
     function qs(s){return document.querySelector(s)}function fmtPct(x){return`${Math.round(x*100)}%`}function fmtScore(x){return Number(x).toFixed(1)}function fmtSpeciesScore(x){return Number(x).toFixed(2)}function signedPct(x){return`${x>=0?'+':''}${Math.round(x*100)}%`}function signedScore(x){return`${x>=0?'+':''}${fmtScore(x)}`}function esc(s){return String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}function capFirst(s){s=String(s??'');return s?s.charAt(0).toUpperCase()+s.slice(1):s}function slug(s){return String(s).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
-    function regionOptions(){return [['',''],['sydney-core','Sydney and surrounds'],['sydney-and-surrounds','All regions'],['choose-region','Choose region']]}
+    function regionOptions(){return [['',''],['sydney-core','Greater Sydney'],['sydney-and-surrounds','All regions'],['choose-region','Choose region']]}
     function regionDisplayName(region){return region==='Lithgow and Capertee Valley'?'Capertee Valley':region}
     function individualRegionOptions(){return subregions.map(r=>[slug(r),regionDisplayName(r)])}
     let technicalInfoReturn;
@@ -306,7 +284,7 @@
       header.style.minHeight=topbar.getBoundingClientRect().bottom+window.scrollY+'px';
       header.style.setProperty('--technical-title-width',topbar.querySelector('.report-title').getBoundingClientRect().width+'px');
     }
-    function setTechnicalInfoOpen(open, {trigger=els.technicalInfoBtn, section}={}) {
+    function setTechnicalInfoOpen(open, {trigger=els.technicalInfoBtn}={}) {
       const overlay=els.technicalInfo;
       if (open===overlay.open) return;
       state.technicalInfoOpen=open;
@@ -330,24 +308,17 @@
       document.body.style.overflow='hidden';
       overlay.showModal();
       overlay.scrollTop=0;
-      if (section) {
-        section.open=true;
-        section.scrollIntoView({block:'nearest'});
-        section.querySelector('summary').focus({preventScroll:true});
-      } else {
-        els.technicalInfoClose.focus({preventScroll:true});
-      }
+      els.technicalInfoClose.focus({preventScroll:true});
     }
     function followTechnicalInfoLink(event) {
       const link=event.target.closest('[data-technical-link]');
       if (!link || event.defaultPrevented) return;
       event.preventDefault();
-      const section=els.technicalInfo.querySelector('details'+link.hash);
-      setTechnicalInfoOpen(true,{trigger:link,section});
+      setTechnicalInfoOpen(true,{trigger:link});
     }
-    function initControls(){els.region.innerHTML=regionOptions().map(([v,l])=>`<option value="${v}">${l}</option>`).join('');els.regionChoice.innerHTML=individualRegionOptions().map(([v,l])=>`<option value="${v}">${l}</option>`).join('');els.sort.innerHTML=[['',''],['overall','Average month'],['peak','Best month'],['month','Choose month']].map(([v,l])=>`<option value="${v}">${l}</option>`).join('');els.month.innerHTML=MONTH_FULL.map((m,i)=>`<option value="${i+1}">${m}</option>`).join('');[els.region,els.regionChoice,els.threshold,els.sort,els.month].forEach(el=>el.addEventListener('change',readAndRender));els.species.addEventListener('input',renderSpeciesSuggestions);els.species.addEventListener('focus',renderSpeciesSuggestions);els.hotspot.addEventListener('input',renderHotspotSuggestions);els.hotspot.addEventListener('focus',renderHotspotSuggestions);document.addEventListener('click',e=>{if(!els.species.closest('.choose-control').contains(e.target))els.speciesSuggestions.classList.add('hidden');if(!els.hotspot.closest('.choose-control').contains(e.target))els.hotspotSuggestions.classList.add('hidden')});document.addEventListener('click',followTechnicalInfoLink);window.addEventListener('resize',()=>{if(state.technicalInfoOpen)syncTechnicalHeaderSpacing()});els.technicalInfoBtn.addEventListener('click',()=>setTechnicalInfoOpen(true,{trigger:qs('#titleMenuButton')}));els.technicalInfoClose.addEventListener('click',()=>setTechnicalInfoOpen(false));els.technicalInfo.addEventListener('cancel',event=>{event.preventDefault();setTechnicalInfoOpen(false)});els.clearHotspot.addEventListener('click',()=>{clearHotspot();els.hotspot.focus({preventScroll:true})});els.clearSpecies.addEventListener('click',()=>{clearSpecies();els.species.focus({preventScroll:true})})}
-    function applyHashState(){const p=new URLSearchParams(location.hash.slice(1));const oldSub=p.get('sub');const aliases={'act':'canberra-region','capital-region':'canberra-region','central-west':'lithgow-and-capertee-valley','hunter-valley-exc-newcastle':'lower-hunter','newcastle-and-lake-macquarie':'lower-hunter'};if(aliases[oldSub])p.set('sub',aliases[oldSub]);if(oldSub==='southern-highlands-and-shoalhaven'){p.set('r','sydney-and-surrounds');p.delete('sub')}const ids=new Set(sites.map(s=>s.id));const regionsAllowed=new Set(['sydney-core','sydney-and-surrounds','choose-region']);const sortsAllowed=new Set(['overall','peak','month','species']);if(regionsAllowed.has(p.get('r')))state.region=p.get('r');if(p.get('sub')&&subregions.some(x=>slug(x)===p.get('sub')))state.regionChoice=p.get('sub');if(['off','3.5','20','25'].includes(p.get('t')))state.threshold=p.get('t');if(sortsAllowed.has(p.get('sort')))state.sort=p.get('sort');const month=Number(p.get('m'));if(Number.isInteger(month)&&month>=1&&month<=12)state.month=month;state.excludeNoMonthly=p.get('nom')!=='0';if(p.get('sp')&&speciesNames.includes(p.get('sp')))state.species=p.get('sp');state.siteDetails={};state.siteViews={};const open=(p.get('open')||'').split(',').filter(id=>ids.has(id));open.slice(0,10).forEach(id=>state.siteDetails[id]=true);const views=(p.get('views')||'').split(',').filter(Boolean);views.slice(0,10).forEach(pair=>{const[id,value,...extra]=pair.split(':');if(!ids.has(id)||extra.length||value===undefined||!value.trim())return;const month=Number(value);if(month===0)state.siteViews[id]={overall:true};else if(Number.isInteger(month)&&month>=1&&month<=12)state.siteViews[id]={month}});const hotspot=sites.find(s=>s.id===p.get('h'));if(hotspot){state.hotspot=hotspot.name;state.selectedSite=hotspot.id;state.siteDetails[hotspot.id]=true;applyHotspotRegion(hotspot)}state.hashReady=true}
-    function syncHash(){if(!state.hashReady)return;const p=new URLSearchParams();const region=state.hotspotRegionReturn||state;p.set('r',region.region);if(region.region==='choose-region')p.set('sub',region.regionChoice);p.set('t',state.threshold);p.set('sort',state.sort);if(state.sort==='month')p.set('m',String(state.month));if(state.species)p.set('sp',state.species);if(state.hotspot){const site=sites.find(s=>s.id===state.selectedSite);if(site)p.set('h',site.id)}const open=Object.keys(state.siteDetails).filter(id=>state.siteDetails[id]).slice(0,10);if(open.length)p.set('open',open.join(','));const views=Object.entries(state.siteViews).slice(0,10).map(([id,v])=>`${id}:${v.month||0}`);if(views.length)p.set('views',views.join(','));history.replaceState(null,'',`${location.pathname}${location.search}#${p.toString()}`)}
+    function initControls(){els.region.innerHTML=regionOptions().map(([v,l])=>`<option value="${v}">${l}</option>`).join('');els.regionChoice.innerHTML=individualRegionOptions().map(([v,l])=>`<option value="${v}">${l}</option>`).join('');els.sort.innerHTML=[['',''],['overall','Average month'],['peak','Best month'],['month','Choose month']].map(([v,l])=>`<option value="${v}">${l}</option>`).join('');els.month.innerHTML=MONTH_FULL.map((m,i)=>`<option value="${i+1}">${m}</option>`).join('');[els.region,els.regionChoice,els.sort,els.month].forEach(el=>el.addEventListener('change',readAndRender));els.species.addEventListener('input',renderSpeciesSuggestions);els.species.addEventListener('focus',renderSpeciesSuggestions);els.hotspot.addEventListener('input',renderHotspotSuggestions);els.hotspot.addEventListener('focus',renderHotspotSuggestions);document.addEventListener('click',e=>{if(!els.species.closest('.choose-control').contains(e.target))els.speciesSuggestions.classList.add('hidden');if(!els.hotspot.closest('.choose-control').contains(e.target))els.hotspotSuggestions.classList.add('hidden')});document.addEventListener('click',followTechnicalInfoLink);window.addEventListener('resize',()=>{if(state.technicalInfoOpen)syncTechnicalHeaderSpacing()});els.technicalInfoBtn.addEventListener('click',()=>setTechnicalInfoOpen(true,{trigger:qs('#titleMenuButton')}));els.technicalInfoClose.addEventListener('click',()=>setTechnicalInfoOpen(false));els.technicalInfo.addEventListener('cancel',event=>{event.preventDefault();setTechnicalInfoOpen(false)});els.clearHotspot.addEventListener('click',()=>{clearHotspot();els.hotspot.focus({preventScroll:true})});els.clearSpecies.addEventListener('click',()=>{clearSpecies();els.species.focus({preventScroll:true})})}
+    function applyHashState(){const p=new URLSearchParams(location.hash.slice(1));const oldSub=p.get('sub');const aliases={'act':'canberra-region','capital-region':'canberra-region','central-west':'lithgow-and-capertee-valley','hunter-valley-exc-newcastle':'lower-hunter','newcastle-and-lake-macquarie':'lower-hunter'};if(aliases[oldSub])p.set('sub',aliases[oldSub]);if(oldSub==='southern-highlands-and-shoalhaven'){p.set('r','sydney-and-surrounds');p.delete('sub')}const ids=new Set(sites.map(s=>s.id));const regionsAllowed=new Set(['sydney-core','sydney-and-surrounds','choose-region']);const sortsAllowed=new Set(['overall','peak','month','species']);if(regionsAllowed.has(p.get('r')))state.region=p.get('r');if(p.get('sub')&&subregions.some(x=>slug(x)===p.get('sub')))state.regionChoice=p.get('sub');if(sortsAllowed.has(p.get('sort')))state.sort=p.get('sort');const month=Number(p.get('m'));if(Number.isInteger(month)&&month>=1&&month<=12)state.month=month;state.excludeNoMonthly=p.get('nom')!=='0';if(p.get('sp')&&speciesNames.includes(p.get('sp')))state.species=p.get('sp');state.siteDetails={};state.siteViews={};const open=(p.get('open')||'').split(',').filter(id=>ids.has(id));open.slice(0,10).forEach(id=>state.siteDetails[id]=true);const views=(p.get('views')||'').split(',').filter(Boolean);views.slice(0,10).forEach(pair=>{const[id,value,...extra]=pair.split(':');if(!ids.has(id)||extra.length||value===undefined||!value.trim())return;const month=Number(value);if(month===0)state.siteViews[id]={overall:true};else if(Number.isInteger(month)&&month>=1&&month<=12)state.siteViews[id]={month}});const hotspot=sites.find(s=>s.id===p.get('h'));if(hotspot){state.hotspot=hotspot.name;state.selectedSite=hotspot.id;state.siteDetails[hotspot.id]=true;applyHotspotRegion(hotspot)}state.hashReady=true}
+    function syncHash(){if(!state.hashReady)return;const p=new URLSearchParams();const region=state.hotspotRegionReturn||state;p.set('r',region.region);if(region.region==='choose-region')p.set('sub',region.regionChoice);p.set('sort',state.sort);if(state.sort==='month')p.set('m',String(state.month));if(state.species)p.set('sp',state.species);if(state.hotspot){const site=sites.find(s=>s.id===state.selectedSite);if(site)p.set('h',site.id)}const open=Object.keys(state.siteDetails).filter(id=>state.siteDetails[id]).slice(0,10);if(open.length)p.set('open',open.join(','));const views=Object.entries(state.siteViews).slice(0,10).map(([id,v])=>`${id}:${v.month||0}`);if(views.length)p.set('views',views.join(','));history.replaceState(null,'',`${location.pathname}${location.search}#${p.toString()}`)}
     const onlineData={speciesLoaded:new Set()};
     let selectionVersion=0;
     const detailVersions=new Map();
@@ -396,9 +367,10 @@
       const name=regionDisplayName(value);
       return {name, preposition:name==='Central Coast'?'on the':articles.has(name)?'in the':'in'};
     }
-    async function fetchJson(path){const response=await fetch(path);if(!response.ok)throw new Error(`Unable to load ${path}`);return response.json()}
+    const reportDataVersion='96d9520865f9';
+    async function fetchJson(path){const url=path.includes('?')?path:path+'?v='+reportDataVersion;const response=await fetch(url);if(!response.ok)throw new Error(`Unable to load ${path}`);return response.json()}
     async function ensureSiteDetails(id){const site=sites.find(s=>s.id===id);if(!site||site.detailsLoaded)return;site.species=await fetchJson(`data/hotspots/${encodeURIComponent(id)}.json`);site.detailsLoaded=true}
-    async function ensureSpecies(name){if(!name||onlineData.speciesLoaded.has(name))return;const index=speciesNames.indexOf(name);if(index<0)return;const rows=await fetchJson(`data/species/${index}.json`);rows.forEach(([id,overallProb,contribution,rarity,monthly,seasonal,flags,interval,monthlyIntervals,recordedDates,component])=>{const site=sites.find(s=>s.id===id);if(site&&!site.species.some(existing=>existing.name===name))site.species.push({name,overallProb,contribution,rarity,monthly,seasonal:seasonal||'',flags:flags||[],interval,monthlyIntervals,recordedDates,...(component||{})})});onlineData.speciesLoaded.add(name)}
+    async function ensureSpecies(name){if(!name||onlineData.speciesLoaded.has(name))return;const index=speciesNames.indexOf(name);if(index<0)return;const rows=await fetchJson(`data/species/${index}.json`);const byId=new Map(sites.map(site=>[site.id,site]));rows.forEach(([id,overallProb,contribution,rarity,monthly,seasonal,flags,interval,monthlyIntervals,recordedDates,component])=>{const site=byId.get(id);if(site&&!site.species.some(existing=>existing.name===name))site.species.push({name,overallProb,contribution,rarity,monthly,seasonal:seasonal||'',flags:flags||[],interval,monthlyIntervals,recordedDates,...(component||{})})});onlineData.speciesLoaded.add(name)}
     function restoreHotspotRegion(){
       const previous=state.hotspotRegionReturn;
       state.hotspotRegionReturn=null;
@@ -431,11 +403,10 @@
       if (target === els.sort || target === els.month) state.siteViews = {};
       state.sort = els.sort.value || 'overall';
       state.month = Number(els.month.value || 9);
-      state.threshold = els.threshold.checked && !state.species ? (isAllBirds() ? '25' : '3.5') : 'off';
       render();
     }
-    function syncControls(){const hotspot=!!state.hotspot;els.region.disabled=false;els.regionChoice.disabled=false;els.threshold.disabled=false;els.sort.disabled=false;els.species.disabled=false;els.region.value=state.region;els.regionChoice.value=state.regionChoice;els.threshold.checked=thresholdOn();els.sort.value=state.sort;els.month.value=state.month;els.species.value=state.species;els.hotspot.value=state.hotspot;els.clearHotspot.classList.toggle('hidden',!hotspot);els.clearSpecies.classList.toggle('hidden',!state.species);els.technicalInfoCard.classList.toggle('open',state.technicalInfoOpen);els.technicalInfoBtn.setAttribute('aria-expanded',String(state.technicalInfoOpen));els.mapPanel.classList.toggle('open',state.mapOpen);els.mapBody.classList.toggle('hidden',!state.mapOpen)}
-    async function selectSpecies(name){if(!speciesNames.includes(name))return false;const version=beginSelection(),view=state;showLoadMessage('Loading species…');try{await ensureSpecies(name)}catch(error){if(selectionIsCurrent(version,view)){syncControls();showLoadMessage('Species data could not be loaded.',()=>selectSpecies(name))}return false}if(!selectionIsCurrent(version,view))return false;clearLoadMessage();if(state.hotspot)exitHotspot();if(!state.species){state.speciesReturn={sort:state.sort,month:state.month,threshold:state.threshold};state.threshold='off'}state.species=name;state.sort='peak';state.siteViews={};state.mapNeedsFit=true;els.species.value=name;els.speciesSuggestions.classList.add('hidden');render();return true}
+    function syncControls(){const hotspot=!!state.hotspot;els.region.disabled=false;els.regionChoice.disabled=false;els.sort.disabled=false;els.species.disabled=false;els.region.value=state.region;els.regionChoice.value=state.regionChoice;els.sort.value=state.sort;els.month.value=state.month;els.species.value=state.species;els.hotspot.value=state.hotspot;els.clearHotspot.classList.toggle('hidden',!hotspot);els.clearSpecies.classList.toggle('hidden',!state.species);els.technicalInfoCard.classList.toggle('open',state.technicalInfoOpen);els.technicalInfoBtn.setAttribute('aria-expanded',String(state.technicalInfoOpen));els.mapPanel.classList.toggle('open',state.mapOpen);els.mapBody.classList.toggle('hidden',!state.mapOpen)}
+    async function selectSpecies(name){if(!speciesNames.includes(name))return false;const version=beginSelection(),view=state;showLoadMessage('Loading species…');try{await ensureSpecies(name)}catch(error){if(selectionIsCurrent(version,view)){syncControls();showLoadMessage('Species data could not be loaded.',()=>selectSpecies(name))}return false}if(!selectionIsCurrent(version,view))return false;clearLoadMessage();if(state.hotspot)exitHotspot();if(!state.species){state.speciesReturn={sort:state.sort,month:state.month}}state.species=name;state.speciesTiers='1111';state.sort='peak';state.siteViews={};state.mapNeedsFit=true;els.species.value=name;els.speciesSuggestions.classList.add('hidden');render();return true}
     const speciesAliases={
       "Black-backed Bittern":["Little Bittern"],
       "Plumed Egret":["Intermediate Egret"],
@@ -499,13 +470,13 @@
       state.mapNeedsFit = false;
       render();
     }
-    function clearSpecies(){beginSelection();restoreHotspotRegion();const prior=state.speciesReturn;state.species='';if(prior){state.sort=prior.sort;state.month=prior.month;state.threshold=prior.threshold}state.speciesReturn=null;state.siteViews={};els.species.value='';els.speciesSuggestions.classList.add('hidden');state.mapNeedsFit=true;render()}
+    function clearSpecies(){beginSelection();restoreHotspotRegion();const prior=state.speciesReturn;state.species='';if(prior){state.sort=prior.sort;state.month=prior.month}state.speciesReturn=null;state.siteViews={};els.species.value='';els.speciesSuggestions.classList.add('hidden');state.mapNeedsFit=true;render()}
     async function selectHotspot(site,{fromMap=false,preserveMonth=false}={}){const version=beginSelection(),view=state;showLoadMessage('Loading hotspot…');try{await ensureSiteDetails(site.id)}catch(error){if(selectionIsCurrent(version,view)){syncControls();showLoadMessage('Hotspot data could not be loaded.',()=>selectHotspot(site,{fromMap}))}return false}if(!selectionIsCurrent(version,view))return false;clearLoadMessage();applyHotspotRegion(site);state.hotspot=site.name;state.selectedSite=site.id;state.mapOpen=true;state.focusSelectedHotspot=!fromMap;state.siteViews=preserveMonth&&state.siteViews[site.id]?{[site.id]:state.siteViews[site.id]}:{};state.siteDetails[site.id]=true;els.hotspot.value=site.name;els.hotspotSuggestions.classList.add('hidden');render();return true}
-    async function showSingleHotspot(id){const site=sites.find(s=>s.id===id);if(!site)return false;const selected=await selectHotspot(site,{preserveMonth:document.body.dataset.mode!=='night'});if(selected)requestAnimationFrame(()=>requestAnimationFrame(()=>{if(state.selectedSite===id)els.mapPanel.scrollIntoView({behavior:'smooth',block:'start'})}));return selected}
+    async function showSingleHotspot(id){const site=sites.find(s=>s.id===id);if(!site)return false;const selected=await selectHotspot(site,{preserveMonth:true});if(selected)requestAnimationFrame(()=>requestAnimationFrame(()=>{if(state.selectedSite===id)els.mapPanel.scrollIntoView({behavior:'smooth',block:'start'})}));return selected}
     function toggleHotspotOnMap(id) {
       if (!state.hotspot || state.selectedSite!==id) return showSingleHotspot(id);
       clearHotspot({returnTo:id});
-      const header=els.reports.querySelector(`[data-report-id="${CSS.escape(id)}"] .day-report-header`);
+      const header=materializeReport(id)?.querySelector('.day-report-header');
       if (!header) return;
       header.querySelector('.report-map-marker').focus({preventScroll:true});
       const target=els.reports.querySelector('.returned-hotspot-note') || header;
@@ -552,89 +523,75 @@
         replacement.animate([{height:currentHeight+'px',opacity:.85,overflow:'clip'},
           {height:replacement.getBoundingClientRect().height+'px',opacity:1,overflow:'clip'}],timing);
       }
-      if (focus) replacement?.querySelector('.report-collapse-arrow')?.focus({preventScroll:true});
+      if (focus) replacement?.querySelector('.header-toggle-hit')?.focus({preventScroll:true});
       return true;
     }
     function renderHotspotSuggestions(){const norm=s=>s.trim().toLowerCase().replace(/['’‘ʼ]/g,'');const q=norm(els.hotspot.value);if(document.activeElement!==els.hotspot||!q||q===norm(state.hotspot)){els.hotspotSuggestions.classList.add('hidden');return}const matches=sites.filter(s=>norm(s.name).includes(q)).slice(0,8);if(!matches.length){els.hotspotSuggestions.classList.add('hidden');return}els.hotspotSuggestions.innerHTML=matches.map(s=>`<button class="suggestion" type="button" data-site="${s.id}">${esc(s.name)}</button>`).join('');els.hotspotSuggestions.classList.remove('hidden');els.hotspotSuggestions.querySelectorAll('[data-site]').forEach(btn=>btn.addEventListener('click',()=>{const site=sites.find(s=>s.id===btn.dataset.site);if(site)selectHotspot(site)}))}
-    function inRegion(site){if(state.region==='sydney-and-surrounds')return site.group==='Greater Sydney and Illawarra'||site.group==='Sydney surrounds';if(state.region==='sydney-core')return site.group==='Greater Sydney and Illawarra';if(state.region==='choose-region')return slug(site.region)===state.regionChoice||slug(site.group)===state.regionChoice;return true}function thresholdOn(){return state.threshold!=='off'}function monthScore(site,m){return site.hasSeasonality?site.monthly[m-1]:site.score}function monthChecklists(site,m){return site.hasSeasonality?site.monthlyChecklists?.[m-1]??site.checklists:site.checklists}function peakMonth(site){if(!site.hasSeasonality||Math.max(...site.monthly)-Math.min(...site.monthly)<1e-12)return null;let best=0;site.monthly.forEach((v,i)=>{if(v>site.monthly[best])best=i});return best+1}function speciesFor(site,name){return site.species.find(s=>s.name.toLowerCase()===name.toLowerCase())}
-    // In species best-month view, best-only first limits months by site score,
-    // then chooses the highest species probability: the best qualifying month.
-    function speciesView(site){const sp=speciesFor(site,state.species);if(!sp)return{prob:0,month:null,contribution:0,qualifies:false};if(state.sort==='overall'||!sp.monthly||!site.hasSeasonality)return{prob:sp.overallProb,month:null,contribution:sp.contribution,sp,qualifies:!thresholdOn()||scoreQualifies(siteScore(site))};if(state.sort==='month'){const m=state.month;return{prob:sp.monthly[m-1],month:m,contribution:sp.monthly[m-1]*sp.rarity,sp,qualifies:!thresholdOn()||scoreQualifies(monthScore(site,m))}}const months=MONTHS.map((_,i)=>i+1).filter(m=>!thresholdOn()||scoreQualifies(monthScore(site,m)));if(!months.length)return{prob:0,month:null,contribution:0,sp,qualifies:false};if(Math.max(...sp.monthly)-Math.min(...sp.monthly)<1e-12)return{prob:sp.overallProb,month:null,contribution:sp.contribution,sp,qualifies:true};const best=months.reduce((a,m)=>sp.monthly[m-1]>sp.monthly[a-1]?m:a,months[0]);return{prob:sp.monthly[best-1],month:best,contribution:sp.monthly[best-1]*sp.rarity,sp,qualifies:true}}
+    function inRegion(site){if(state.region==='sydney-and-surrounds')return site.group==='Greater Sydney and Illawarra'||site.group==='Sydney surrounds';if(state.region==='sydney-core')return site.group==='Greater Sydney and Illawarra';if(state.region==='choose-region')return slug(site.region)===state.regionChoice||slug(site.group)===state.regionChoice;return true}function monthScore(site,m){return site.hasSeasonality?site.monthly[m-1]:site.score}function monthChecklists(site,m){return site.hasSeasonality?site.monthlyChecklists?.[m-1]??site.checklists:site.checklists}function peakMonth(site){if(!site.hasSeasonality||Math.max(...site.monthly)-Math.min(...site.monthly)<1e-12)return null;let best=0;site.monthly.forEach((v,i)=>{if(v>site.monthly[best])best=i});return best+1}function speciesFor(site,name){return site.species.find(s=>s.name.toLowerCase()===name.toLowerCase())}
+    function bestSpeciesMonth(sp) {
+      if (!sp?.monthly?.length || Math.max(...sp.monthly)-Math.min(...sp.monthly)<1e-12) return null;
+      return sp.monthly.indexOf(Math.max(...sp.monthly))+1;
+    }
+    function speciesView(site) {
+      const sp=speciesFor(site,state.species);
+      if(!sp)return {prob:0,month:null,contribution:0};
+      const month=state.sort==='month'?state.month:state.sort==='peak'?bestSpeciesMonth(sp):null;
+      const prob=month?sp.monthly[month-1]:sp.overallProb;
+      return {prob,month,contribution:prob*sp.rarity,sp};
+    }
     function viewFor(site){if(state.species){const sv=speciesView(site);return{label:sv.month?MONTH_FULL[sv.month-1]:'Average month',score:sv.month?monthScore(site,sv.month):siteScore(site),month:sv.month,speciesView:sv,checklists:site.checklists,checklistLabel:'Checklists',source:'report'}}if(state.sort==='peak'){const m=peakMonth(site);if(!m)return{label:'Average month',score:siteScore(site),month:null,checklists:site.checklists,checklistLabel:'Checklists',source:'report'};return{label:MONTH_FULL[m-1],score:monthScore(site,m),month:m,checklists:site.checklists,checklistLabel:'Checklists',source:'report'}}if(state.sort==='month'){if(!site.hasSeasonality)return{label:'Average month',score:siteScore(site),month:null,checklists:site.checklists,checklistLabel:'Checklists',source:'report'};return{label:MONTH_FULL[state.month-1],score:monthScore(site,state.month),month:state.month,checklists:site.checklists,checklistLabel:'Checklists',source:'report'}}return{label:'Average month',score:siteScore(site),month:null,checklists:site.checklists,checklistLabel:'Checklists',source:'report'}}
     function siteDisplayView(site){const local=state.siteViews[site.id];if(local?.month&&site.hasSeasonality){const m=local.month;const base=viewFor(site);return{...base,label:MONTH_FULL[m-1],score:monthScore(site,m),month:m,checklists:site.checklists,checklistLabel:'Checklists',source:'site'}}if(local?.overall){const base=viewFor(site);return{...base,label:'Average month',score:siteScore(site),month:null,checklists:site.checklists,checklistLabel:'Checklists',source:'site'}}return viewFor(site)}
     function setSiteView(id,value){if(value==='overall')resetSiteMonth(id);else setSiteMonth(id,Number(value))}
     function setSiteMonth(id,month){beginSelection({keepReturnedHotspot:true});state.siteViews[id]={month};render()}
     function resetSiteMonth(id){beginSelection({keepReturnedHotspot:true});state.siteViews[id]={overall:true};render()}
-    function baseFilteredSites(){let arr=sites.filter(inRegion);if(state.species){arr=arr.filter(s=>speciesFor(s,state.species));if(thresholdOn())arr=arr.filter(s=>speciesView(s).qualifies);arr.sort((a,b)=>speciesView(b).prob-speciesView(a).prob||a.name.localeCompare(b.name));return arr.slice(0,30)}if(thresholdOn())arr=arr.filter(s=>scoreQualifies(viewFor(s).score));arr.sort((a,b)=>viewFor(b).score-viewFor(a).score||a.name.localeCompare(b.name));return arr}
-    function filteredSites(){if(state.hotspot)return sites.filter(s=>s.id===state.selectedSite);return baseFilteredSites()}
-    function hotspotMapSites(){
-      const visible=baseFilteredSites();
-      const selected=sites.find(site=>site.id===state.selectedSite);
-      if(!selected)return visible;
-      let markers=visible;
-      if(!state.species&&!visible.some(site=>site.region===selected.region&&site.x&&site.y)){
-        const nightMode=document.body.dataset.mode==='night';
-        markers=[...visible,...sites.filter(site=>site.region===selected.region&&site.x&&site.y&&
-          (nightMode||!thresholdOn()||scoreQualifies(viewFor(site).score)))];
+    function baseFilteredSites() {
+      const speciesMode=!!state.species;
+      const bands=speciesMode?probabilityBands:scoreBands();
+      const tiers=speciesMode?state.speciesTiers:state.modeTiers;
+      const matches=sites.filter(site=>inRegion(site)&&(!speciesMode||speciesFor(site,state.species)));
+      const ranked=matches.map(site=>({site,value:speciesMode?speciesView(site).prob:viewFor(site).score}));
+      const rows=ranked.filter(({value})=>tiers[tierIndex(value,bands)]==='1')
+        .sort((a,b)=>b.value-a.value||a.site.name.localeCompare(b.site.name)).map(({site})=>site);
+      return {rows,hasRecords:matches.length>0};
+    }
+    function hotspotMapSites(rows, selected) {
+      if(!selected)return rows;
+      const markers=rows.slice();
+      if(!state.species&&!rows.some(site=>site.region===selected.region&&Number.isFinite(site.x)&&Number.isFinite(site.y))){
+        for(const site of sites)if(site.region===selected.region&&!markers.includes(site)&&
+          state.modeTiers[tierIndex(viewFor(site).score,scoreBands())]==='1')markers.push(site);
       }
-      if(!markers.some(site=>site.id===selected.id))markers.push(selected);
+      if(!markers.includes(selected))markers.push(selected);
       return markers;
     }
-    function mapStackOrder(arr){const speciesMode=!!state.species;return[...arr].sort((a,b)=>{const aValue=speciesMode?(speciesView(a).prob??-Infinity):viewFor(a).score;const bValue=speciesMode?(speciesView(b).prob??-Infinity):viewFor(b).score;return aValue-bValue||b.name.localeCompare(a.name)})}
-    function hotspotResultSummary(count){
-      const selected=state.hotspot&&sites.find(site=>site.id===state.selectedSite);
-      const region=selected?.region || (state.region==='choose-region'
-        ? subregions.find(name=>slug(name)===state.regionChoice)||'the selected region'
-        : state.region==='sydney-core'?'Sydney and surrounds':'all regions');
-      const phrase=regionPhrase(region), location=phrase.preposition+' '+phrase.name;
-      if(selected)return '1 hotspot selected '+location;
-      const total=count?count.toLocaleString('en-AU')+' hotspot'+(count===1?'':'s'):'No hotspots';
-      if(!count&&state.species)return 'No records of '+state.species+' '+location;
-      if(document.body.dataset.mode==='night'){
-        return total+(state.species?' reporting '+state.species:'')+' '+location;
-      }
-      if(state.species){
-        const top=count===30?'30 best hotspots':total;
-        const cutoff=thresholdOn()?(isAllBirds()?' (25 or more expected species)':' (good or excellent only)'):'';
-        return top+' shown for '+state.species+' '+location+cutoff+'.';
-      }
-      if(!thresholdOn())return total+' '+location+'.';
-      if(isAllBirds())return total+' with 25 or more expected species '+location+'.';
-      return total+(count===1?' is':' are')+' good or excellent '+location+'.';
+    function mapStackOrder(rows) {
+      // Stronger values are drawn last so overlapping pins stay readable.
+      const value=site=>state.species?speciesView(site).prob:viewFor(site).score;
+      return rows.map(site=>({site,score:value(site)}))
+        .sort((a,b)=>a.score-b.score||b.site.name.localeCompare(a.site.name)).map(({site})=>site);
     }
-
     function render() {
-      state.mapOpen = true;
+      state.mapOpen=true;
       syncControls();
-      const rows = filteredSites();
-      els.summary.textContent = hotspotResultSummary(rows.length);
-      if (state.hotspot) {
-        const showAll = document.createElement('button');
-        showAll.type = 'button';
-        showAll.className = 'text-button';
-        showAll.textContent = 'Show all hotspots';
-        showAll.addEventListener('click', () => {
-          clearHotspot();
-          els.hotspot.focus({preventScroll:true});
-        });
-        els.summary.append(' · ', showAll);
-      }
-      renderMapStable(mapStackOrder(state.hotspot ? hotspotMapSites() : rows));
-      renderReports(hotspotReportRows(rows));
+      const {rows,hasRecords}=baseFilteredSites();
+      const selected=state.hotspot?sites.find(site=>site.id===state.selectedSite):null;
+      renderCaption(rows,hasRecords,selected);
+      renderMapStable(mapStackOrder(hotspotMapSites(rows,selected)));
+      renderReports(hotspotReportRows(selected?[selected]:rows));
       renderSpeciesSuggestions();
       renderHotspotSuggestions();
       syncHash();
     }
 
     let reportBasemap, reportBasemapName, cartoUnavailable = false;
-    function ensureReportMap(mode) {
+    function ensureReportMap() {
       if (!window.__siteMap) {
         window.__siteMap = L.map('mockMap');
         window.__siteMarkerLayer = L.layerGroup().addTo(window.__siteMap);
         window.__siteSelectionLayer = L.layerGroup().addTo(window.__siteMap);
       }
       const key = qs('meta[name="carto-basemap-key"]')?.content.trim();
-      const useCarto = mode === 'day' && key && !cartoUnavailable;
+      const useCarto = key && !cartoUnavailable;
       const name = useCarto ? 'positron' : 'osm';
       if (reportBasemapName === name) return;
       reportBasemap?.remove();
@@ -649,7 +606,7 @@
         layer.on('tileerror', () => {
           if (reportBasemap !== layer || ++failures < 3) return;
           cartoUnavailable = true;
-          ensureReportMap('day');
+          ensureReportMap();
         });
       }
       reportBasemap = layer;
@@ -660,16 +617,14 @@
       const currentState = state, token = ++state.mapRenderToken;
       const speciesMode = !!state.species;
       const bands = speciesMode ? probabilityBands : scoreBands();
-      const title = speciesMode ? 'Chance on a visit' : isAllBirds() ? 'Expected species' : '';
-      els.legend.innerHTML = (title ? `<h3 class="legend-title">${title}</h3>` : '') +
-        legendSwatches(bands);
+      renderLegend(bands);
       requestAnimationFrame(() => {
-        if (state !== currentState || token !== state.mapRenderToken || document.body.dataset.mode === 'night') return;
+        if (state !== currentState || token !== state.mapRenderToken) return;
         if (!window.L) {
           els.map.innerHTML = '<p class="empty">Map library unavailable.</p>';
           return;
         }
-        ensureReportMap('day');
+        ensureReportMap();
         window.__siteMarkerLayer.clearLayers();
         window.__siteSelectionLayer.clearLayers();
         const bounds = [];
@@ -710,11 +665,10 @@
         state.mapNeedsFit = false;
       });
     }
-    let renderReports, siteHtml, speciesMonthChart;
+    let renderReports, siteHtml;
     async function bootstrap(){try{sites=await fetchJson('data/summary.json');await Promise.all([loadAllSpeciesScores(),loadHotspotPreviews()]);initControls();applyHashState();await Promise.all(Object.keys(state.siteDetails).filter(id=>state.siteDetails[id]).map(id=>ensureSiteDetails(id)));if(state.hotspot&&state.selectedSite)await ensureSiteDetails(state.selectedSite);if(speciesNames.includes(state.species))await ensureSpecies(state.species);render()}catch(error){els.reports.innerHTML='<p class="empty">The report data could not be loaded. Please refresh the page.</p>';console.error(error)}}
-    // Started by night-mode.js after the mode adapters are installed.
   </script>
-<script src="vendor/leaflet/leaflet.js"></script><script src="unified_cards.js?v=30cf47e71c08"></script><script src="all-birds.js?v=2815bc411e7f"></script><script src="night-mode.js?v=19c3dfe1482e"></script></body>
+<script src="vendor/leaflet/leaflet.js"></script><script src="unified_cards.js?v=ece7169d1096"></script><script src="report-list.js?v=95f62cfcf55b"></script><script src="all-birds.js?v=823498a78213"></script><script>bootstrap();</script></body>
 </html>
 
 
